@@ -1,0 +1,382 @@
+# Design Specification – Premium Space-Tech Landing Page
+
+## Design Goal
+
+Create a premium, futuristic landing page inspired by high-end creative studios and space technology companies.
+
+The website should feel:
+
+- Minimal
+- Luxurious
+- Cinematic
+- Interactive
+- Modern
+- Premium
+- Smooth and immersive
+
+Avoid looking like a template.
+
+---
+
+# Color Palette
+
+Primary Background:
+#050505
+
+Secondary Background:
+#111111
+
+Surface:
+#181818
+
+Primary Text:
+#FFFFFF
+
+Secondary Text:
+#B7B7B7
+
+Accent:
+#F5D76E
+
+Border:
+rgba(255,255,255,0.08)
+
+---
+
+# Typography
+
+Use:
+
+Inter
+or
+Satoshi
+
+Hero Heading
+
+Weight:
+800
+
+Size:
+72px–120px
+
+Spacing:
+-3%
+
+Body
+
+18px
+
+Medium weight
+
+Comfortable line height
+
+---
+
+# Overall Feel
+
+Everything should have lots of breathing space.
+
+Large margins
+
+Large typography
+
+Minimal UI
+
+Elegant animations
+
+No clutter.
+
+---
+
+# Navbar
+
+Transparent while at top.
+
+Changes to blurred dark background while scrolling.
+
+Contains
+
+Logo (left)
+
+Navigation (center)
+
+Contact button (right)
+
+Hover animations
+
+Smooth underline animation.
+
+---
+
+# Hero Section
+
+Full screen.
+
+Background should use a cinematic video or animated 3D scene.
+
+Dark overlay.
+
+Large centered heading.
+
+Example style:
+
+"Let's build the future."
+
+Large CTA button.
+
+Secondary text underneath.
+
+Mouse scroll indicator.
+
+---
+
+# Buttons
+
+Rounded pill buttons.
+
+White background.
+
+Black text.
+
+Hover:
+
+Scale 1.05
+
+Soft glow
+
+Transition:
+300ms ease
+
+---
+
+# Animations
+
+Use Framer Motion.
+
+Every section fades upward.
+
+Images zoom slightly while scrolling.
+
+Text reveals line by line.
+
+Buttons have hover lift.
+
+Cards slightly tilt on hover.
+
+Parallax background movement.
+
+---
+
+# Sections
+
+## Hero
+
+Fullscreen.
+
+Large headline.
+
+CTA.
+
+Animated background.
+
+---
+
+## About
+
+Split layout.
+
+Large image.
+
+Large text.
+
+Minimal paragraphs.
+
+---
+
+## Services
+
+Grid cards.
+
+Rounded corners.
+
+Glass effect.
+
+Hover elevation.
+
+---
+
+## Projects
+
+Large image cards.
+
+Horizontal scrolling.
+
+Smooth hover zoom.
+
+Dark overlay.
+
+---
+
+## Statistics
+
+Animated counters.
+
+Large typography.
+
+Minimal icons.
+
+---
+
+## Testimonials
+
+Large cards.
+
+Minimal style.
+
+Auto sliding carousel.
+
+---
+
+## Contact
+
+Simple centered section.
+
+Large CTA.
+
+Email.
+
+Social icons.
+
+---
+
+# Footer
+
+Minimal.
+
+Dark.
+
+Thin divider.
+
+Navigation links.
+
+Social links.
+
+Copyright.
+
+---
+
+# Components
+
+Cards
+
+Rounded 24px
+
+Glass morphism
+
+Backdrop blur
+
+Soft shadow
+
+Buttons
+
+Rounded 999px
+
+Hover lift
+
+Inputs
+
+Dark
+
+Rounded
+
+Thin border
+
+Focus glow
+
+---
+
+# Motion
+
+Page transition
+
+Fade
+
+0.6s
+
+Hero text
+
+Slide up
+
+0.8s
+
+Cards
+
+Stagger animation
+
+Navbar
+
+Smooth blur while scrolling
+
+Images
+
+Parallax
+
+---
+
+# Responsive
+
+Desktop first.
+
+Tablet optimized.
+
+Fully responsive mobile.
+
+No horizontal scrolling.
+
+---
+
+# Performance
+
+Use lazy loading.
+
+Optimize images.
+
+Prefer CSS animations over heavy JS.
+
+Maintain Lighthouse score above 90.
+
+---
+
+# Accessibility
+
+Proper semantic HTML.
+
+Keyboard navigation.
+
+ARIA labels.
+
+High color contrast.
+
+---
+
+# Tech Stack
+
+React
+
+Vite
+
+Tailwind CSS
+
+Framer Motion
+
+React Icons
+
+GSAP (optional for premium animations)
+
+---
+
+# Important
+
+Do NOT copy Boiler Lab's source code, branding, logos, text, images, videos, or exact layout.
+
+Instead, create an original premium design that captures the same level of elegance, cinematic feel, smooth animations, spacious layout, and futuristic aesthetic.
